@@ -6,21 +6,21 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Secure ESP32-based embedded system demonstrating practical IoT security.
+> ESP32 IoT security project (Arduino/C++): Reed/vibration sensor detects enclosure opening or movement and logs a security event
 
-An **ESP32 IoT security** project focused on secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+An **ESP32 IoT security** project focused on physical security, tamper evidence.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
 
 ## Concept
-Secure ESP32-based embedded system demonstrating practical IoT security.
+Reed/vibration sensor detects enclosure opening or movement and logs a security event.
 
 ## Security Angle
-Secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+Physical security, tamper evidence.
 
 ## Hardware
-`ESP32`
+`ESP32, reed switch or SW-420, buzzer`
 
 ## Architecture & Data Flow
 
@@ -53,8 +53,13 @@ Physical-Tamper-Alarm/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Physical Tamper Alarm · ESP32 · ESP32, reed switch or SW-420, buzzer · Physical security, tamper evidence. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `physical` `tamper` `alarm`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `tamper-detection` `sensors` `physical` `tamper` `alarm`
 
 ---
 
