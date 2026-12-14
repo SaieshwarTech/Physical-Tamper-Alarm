@@ -1,0 +1,13 @@
+Physical Tamper Alarm
+=====================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Reed/vibration  | --> |      ESP32        | --> | Buzzer + Cloud l |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
